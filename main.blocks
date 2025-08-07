@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="xBG?@yK:Fca-D/X44J,/" x="0" y="0"></block><block type="device_forever" id="|Q1!G#4,++1nTn[Avj@^" x="205" y="0"></block><block type="device_button_event" id="+%M(bo+-J~g[XWM|sscD" x="295" y="210"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="controls_repeat_ext" id="{^eMQpqlEyoBo0c/N)E+"><value name="TIMES"><shadow type="math_whole_number" id="$82i}:u)2T{V-Q+.(Y,V"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="6hRbT8[JBFHrQ8v`e~Mn"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        # # # # # 
+        . . . # . 
+        . . . . .
+        `</field><next><block type="device_pause" id="5.h+f`ik(2o5t-ua4WW,"><value name="pause"><shadow type="timePicker" id="O;5kD[zwvWU8H0V~Auel"><field name="ms">200</field></shadow></value><next><block type="device_clear_display" id="Ec*2E_nT$W_vw0/Nd@%r"><next><block type="device_pause" id="xaj9F9Me1sg)`u3D(hp."><value name="pause"><shadow type="timePicker" id="N47t$Oo4OqI_hRM6#u%J"><field name="ms">200</field></shadow></value></block></next></block></next></block></next></block></statement></block></statement></block></xml>
